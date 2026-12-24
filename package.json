@@ -1,7 +1,7 @@
 {
   "name": "dsh-cache-poison-shield",
   "version": "0.1.0",
-  "description": "Zero-token Web cache poisoning & deception auditor for JS/TS and Python: flags unkeyed proxy headers (x-forwarded-host, x-original-url, x-rewrite-url) reflected on responses, Cache-Control public/s-maxage paired with session/cookies/auth, missing Vary headers on negotiated responses, wildcard routes susceptible to .css/.js cache deception, and weak unquoted/MD5 ETags, plus a safe cache policy generator.",
+  "description": "Zero-token Web cache poisoning & deception auditor for JS/TS and Python: flags reflected unkeyed proxy headers (X-Forwarded-Host/X-Original-URL), public caching with auth/cookies, missing Vary headers, wildcard .css/.js cache deception routes, and weak ETags, plus a safe cache policy generator.",
   "type": "module",
   "main": "./index.mjs",
   "exports": {
